@@ -215,14 +215,15 @@ void loop()
 
 # BOM
 
-| Category      | Item                                   | Quantity | Unit Price (€) |   Total (€) | Notes                  |
-| ------------- | -------------------------------------- | -------: | -------------: | ----------: | ---------------------- |
-| Communication | W5500                                  |        1 |           3.89 |        3.89 | Ethernet controller    |
-| Communication | MAX3485 Module RS-485                  |        4 |           1.40 |        5.60 | One per DMX output     |
-| Controls      | ESP-WROOM-32                           |        1 |           5.89 |        5.89 | Main controller        |
-| Connectique   | XLR 3Pin Panel Mount Connectors Female |        4 |           1.05 |        4.19 | Lot of 4 connectors    |
-| Power         | 5V 2A Power Supply                     |        1 |           2.99 |        2.99 | Main power supply      |
-| Prototype     | 12 Holes Bridge                        |        2 |           2.37 |        4.74 | Electrical connections |
-| **TOTAL**     |                                        |          |                | **27.30 €** |                        |
+| Category      | Item                                   | Quantity | Unit Price ($) | Total ($)   | Notes                  |
+| ------------- | -------------------------------------- | -------- | -------------- | ----------- | ---------------------- |
+| Communication | W5500                                  | 1        | 4.51           | 4.51        | Ethernet controller    |
+| Communication | MAX3485 Module RS-485                  | 4        | 1.62           | 6.50        | One per DMX output     |
+| Controls      | ESP-WROOM-32                           | 1        | 6.83           | 6.83        | Main controller        |
+| Connectique   | XLR 3Pin Panel Mount Connectors Female | 4        | 1.22           | 4.86        | Lot of 4 connectors    |
+| Power         | 5V 2A Power Supply                     | 1        | 3.47           | 3.47        | Main power supply      |
+| Prototype     | 12 Holes Bridge                        | 2        | 2.75           | 5.50        | Electrical connections |
+| **TOTAL**     |                                        |          |                | **31.67 $** |                        |
+
 
 ---
