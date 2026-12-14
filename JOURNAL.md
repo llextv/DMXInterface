@@ -28,7 +28,7 @@ I've work on my BOM with all documentation, choice of ESP32-S3 to management bet
 
 I will made a little box in PLA with my 3D Printer for put all component but no PCB needed for this project, I have cable at home for this project.
 
-**Total time spent: 3 hours**
+**Total time spent: 2 hours**
 
 # June 18: Electric scheme
 I made electrical scheme with all component:
@@ -150,7 +150,7 @@ Universe 1 -> DMX OUT 2
 Universe 2 -> DMX OUT 3
 Universe 3 -> DMX OUT 4
 
-**Total time spent: 2 hours**
+**Total time spent: 1.5 hours**
 
 # July 18 & 19: Response about changes needed
 I receive this message:
@@ -317,3 +317,23 @@ Update it and push
 
 I put DMX OUTPUT panel mount component on 3d
 **Total time spent: 0.15 hours**
+
+# New message PT 11
+I received: 
+i know the last review only asked for usd prices, sorry about that, but going through it properly there's more that needs fixing before this can go through:
+
+    the readme is still the ai version. deleting parts of it didn't really fix that, it needs to be rewritten in your own words
+    the build steps got deleted along with it. right now "the electronics are divided into three main sections:" is followed by nothing. add what to print, how each board mounts, how it's wired and how the base closes
+    the firmware is still written for the esp32-s3. gpio 6, 7 and 10 aren't usable on the esp-wroom-32 dev board, and your diagram has the w5500 cs on d5 while the code uses d5 for dmx2. make the code match the diagram
+    artnetwifi only listens over wifi, so art-net coming in through the w5500 never reaches it. you need an art-net library that works with the ethernet library
+    from what i can see in scheme2.png, the 5v from the adapter goes straight to vcc on the max3485 modules. those are 3.3v parts, so they should run off the esp's 3.3v pin. double check this one
+    the cad assembly still doesn't have the w5500 board, the power input or the wiring. add those and put a screenshot of the inside in the readme, the case pics there are still the old june version
+    the bom is missing screws or inserts, wire, the power jack and the printed parts
+    the assembly link in the readme uses a backslash, so it 404s on github
+    the fusion source got deleted on nov 8, add it back next to the step files hours: cut a bit off the entries that were only repo cleanup or readme edits, 16.6h out of 17.5h
+
+
+So all is patch but for you information my MAX3485 are compaptible for 5V:
+![alt text](image.png)
+
+**Total time spent: 0.5 hours**
